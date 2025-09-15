@@ -1,0 +1,28 @@
+{
+  "brand": {
+    "organizationName": "HarvestNest",
+    "website": "https://harvestnest.ai/homelyharvest",
+    "email": "hello@harvestnest.ai",
+    "mobile": "+91 996 296 1000",
+    "slogan": "Your companion for seasonal, sustainable gardening",
+    "colors": {
+      "primary": "#6B8E23",
+      "secondary": "#2E4F2E"
+    },
+    "chatbot": {
+      "name": "HomelyHarvest AI",
+      "greeting": "🌱 Welcome to HarvestNest! I'm here to help you grow with care.",
+      "avatar": "",
+      "face": ""
+    },
+    "socialMedia": {
+      "blog": "https://harvestnest.ai/blog/homelyharvest",
+      "linkedin": "https://www.linkedin.com/company/harvestnest/",
+      "instagram": "https://instagram.com/homelyharvest_ai",
+      "github": "https://github.com/harvestnest-ai",
+      "x": "https://x.com/homelyharvest_ai",
+      "youtube": "https://youtube.com/@homelyharvest_ai"
+    }
+  }
+}
+
