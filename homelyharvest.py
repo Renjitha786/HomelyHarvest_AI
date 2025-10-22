@@ -14,7 +14,7 @@ if not api_key:
 
 # Configure Gemini
 genai.configure(api_key=api_key)
-model = genai.GenerativeModel("gemini-1.5-flash")
+model = genai.GenerativeModel("models/gemini-2.5-flash")
 
 # Optional: Enable logging
 logging.basicConfig(level=logging.INFO)
@@ -43,6 +43,7 @@ def homelyharvest_chatbot(message, history=None):
     except Exception as e:
         logging.error(f"[Gemini API Error] {e}")
         return "Sorry, I'm having trouble connecting to my garden wisdom right now. Please try again soon."
+
 
 
 
